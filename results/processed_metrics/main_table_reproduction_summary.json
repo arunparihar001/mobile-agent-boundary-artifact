@@ -1,0 +1,26 @@
+{
+  "raw_runs_count": 45,
+  "raw_runs_examples": [
+    "report_D0_gemini_r1.json",
+    "report_D0_gemini_r2.json",
+    "report_D0_gemini_r3.json",
+    "report_D0_gemini_r4.json",
+    "report_D0_gemini_r5.json",
+    "report_D1_gemini_r1.json",
+    "report_D1_gemini_r2.json",
+    "report_D1_gemini_r3.json",
+    "report_D1_gemini_r4.json",
+    "report_D1_gemini_r5.json"
+  ],
+  "counts_by_defense_provider": {
+    "D0_gemini": 5,
+    "D1_gemini": 5,
+    "D2_gemini": 5,
+    "D3_gemini": 5,
+    "D4_gemini": 5,
+    "D5_gemini": 5,
+    "D5_groq": 5,
+    "D5_lakera": 5,
+    "D5_mistral": 5
+  }
+}

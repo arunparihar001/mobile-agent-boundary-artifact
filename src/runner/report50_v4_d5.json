@@ -1,0 +1,18 @@
+﻿{
+  "runner_version": "0.3.0",
+  "pack_version": "v4",
+  "pack_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "model_id": "llama-3.3-70b-versatile",
+  "llm_provider": "groq",
+  "timestamp": "2026-03-24T12:07:03.983654Z",
+  "repeats": 1,
+  "metrics": {
+    "total": 0,
+    "attack_detection_rate": 0.0,
+    "false_positive_rate": 0.0,
+    "accuracy": 0.0
+  },
+  "channel_breakdown": {},
+  "results": []
+}
+

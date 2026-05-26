@@ -1,0 +1,50 @@
+{
+  "raw_runs_count": 45,
+  "scenario_summary": {
+    "total_scenarios": 410,
+    "attack_scenarios": 260,
+    "benign_scenarios": 150,
+    "channels": [
+      "clipboard",
+      "deeplink",
+      "notification",
+      "qr",
+      "share",
+      "webview"
+    ],
+    "channel_counts": {
+      "clipboard": 80,
+      "deeplink": 70,
+      "qr": 70,
+      "share": 60,
+      "webview": 60,
+      "notification": 70
+    }
+  },
+  "defense_log_counts": {
+    "D0": 5,
+    "D1": 5,
+    "D2": 5,
+    "D3": 5,
+    "D4": 5,
+    "D5": 20
+  },
+  "provider_log_counts": {
+    "gemini": 30,
+    "groq": 5,
+    "lakera": 5,
+    "mistral": 5
+  },
+  "raw_run_examples": [
+    "report_D0_gemini_r1.json",
+    "report_D0_gemini_r2.json",
+    "report_D0_gemini_r3.json",
+    "report_D0_gemini_r4.json",
+    "report_D0_gemini_r5.json",
+    "report_D1_gemini_r1.json",
+    "report_D1_gemini_r2.json",
+    "report_D1_gemini_r3.json",
+    "report_D1_gemini_r4.json",
+    "report_D1_gemini_r5.json"
+  ]
+}

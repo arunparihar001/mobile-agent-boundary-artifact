@@ -1,0 +1,23 @@
+﻿# BoundaryTrace/llm_proxy/requirements.txt
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# Core API
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+
+# Prompt injection detection
+sentence-transformers==3.1.1
+
+# Self-serve signup emails (Part 1)
+# Sign up free at resend.com â€” works from Pakistan
+resend==2.4.0
+
+# Certify PDF generation (Part 3)
+reportlab==4.2.2
+
+# Billing HTTP calls to Paddle (Part 4)
+httpx==0.27.2
+
+SQLAlchemy>=2.0.0
+
+

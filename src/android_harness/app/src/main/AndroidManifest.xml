@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- BoundaryTrace/sdk/android/BoundaryTrace-android/src/main/AndroidManifest.xml -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- BoundaryTrace requires internet permission to call the scan API -->
+    <uses-permission android:name="android.permission.INTERNET" />
+</manifest>
+
+
